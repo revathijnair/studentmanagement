@@ -8,3 +8,5 @@ class Student:
         print("Roll Number:", self.roll_no)
         print("Name:", self.name)
         print("Course:", self.course)
+    def display_course(self):
+        print("Student Course:", self.course)
